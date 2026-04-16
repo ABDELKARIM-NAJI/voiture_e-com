@@ -1,0 +1,46 @@
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* Page Transitions */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.page {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Golden accent line */
+.accent-line {
+  height: 3px;
+  background: linear-gradient(90deg, var(--secondary) 0%, var(--primary) 50%, var(--secondary) 100%);
+  margin: 2rem 0;
+  border-radius: 2px;
+}
+
+.accent-line-small {
+  height: 2px;
+  background: var(--secondary);
+  width: 60px;
+  margin: 0.5rem 0;
+}

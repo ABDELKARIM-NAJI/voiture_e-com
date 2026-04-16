@@ -1,0 +1,242 @@
+.produit-hero {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  color: var(--white);
+  padding: 3rem 0;
+  text-align: center;
+}
+
+.produit-hero h1 {
+  color: var(--white);
+  margin-bottom: 0.5rem;
+}
+
+.produit-hero p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.2rem;
+}
+
+/* Filters Section */
+.filters-section {
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.05) 0%, rgba(196, 30, 58, 0.03) 100%);
+}
+
+.filters-container {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
+.filter-btn {
+  background: var(--white);
+  border: 2px solid var(--border);
+  padding: 0.8rem 1.5rem;
+  border-radius: 2rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+  color: var(--text);
+}
+
+.filter-btn:hover {
+  border-color: var(--secondary);
+  background: rgba(212, 175, 55, 0.1);
+  transform: translateY(-3px);
+}
+
+.filter-btn.active {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  color: var(--white);
+  border-color: var(--primary);
+  box-shadow: 0 5px 15px rgba(196, 30, 58, 0.3);
+}
+
+.filter-icon {
+  font-size: 1.2rem;
+}
+
+/* Cars Section */
+.cars-section {
+  background: var(--bg);
+  padding: 3rem 0;
+}
+
+.cars-showcase-grid {
+  margin-top: 2rem;
+}
+
+.car-showcase-card {
+  background: var(--white);
+  border-radius: 1.2rem;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(196, 30, 58, 0.1);
+  transition: all 0.3s ease;
+  border-left: 4px solid var(--secondary);
+  display: flex;
+  flex-direction: column;
+}
+
+.car-showcase-card:hover {
+  transform: translateY(-20px);
+  box-shadow: 0 20px 50px rgba(196, 30, 58, 0.25);
+  border-left-color: var(--primary);
+}
+
+.car-showcase-image {
+  font-size: 5rem;
+  height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.1) 0%, rgba(196, 30, 58, 0.05) 100%);
+  overflow: hidden;
+  position: relative;
+}
+
+.car-image-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.car-showcase-card:hover .car-image-img {
+  transform: scale(1.05);
+}
+
+.car-showcase-content {
+  padding: 1.5rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.car-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 1rem;
+  margin-bottom: 0.8rem;
+}
+
+.car-header h3 {
+  color: var(--primary);
+  margin: 0;
+}
+
+.car-year {
+  background: var(--secondary);
+  color: var(--text);
+  padding: 0.3rem 0.8rem;
+  border-radius: 2rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.car-description {
+  color: var(--text-light);
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+  flex: 1;
+}
+
+.car-specs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin: 1rem 0;
+  background: rgba(212, 175, 55, 0.08);
+  padding: 1rem;
+  border-radius: 0.8rem;
+}
+
+.spec {
+  text-align: center;
+}
+
+.spec-label {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--text-light);
+  margin-bottom: 0.3rem;
+}
+
+.spec-value {
+  display: block;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.car-footer-showcase {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+  gap: 1rem;
+}
+
+.price-label {
+  font-size: 0.85rem;
+  color: var(--text-light);
+  margin-bottom: 0.3rem;
+}
+
+.price-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 0;
+}
+
+.btn-contact {
+  padding: 0.8rem 1.2rem;
+  font-size: 0.95rem;
+}
+
+.no-results {
+  text-align: center;
+  padding: 3rem;
+  color: var(--text-light);
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .produit-hero h1 {
+    font-size: 2rem;
+  }
+
+  .filters-container {
+    gap: 0.5rem;
+  }
+
+  .filter-btn {
+    padding: 0.6rem 1rem;
+    font-size: 0.9rem;
+  }
+
+  .cars-showcase-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .car-specs {
+    grid-template-columns: 1fr;
+  }
+
+  .car-footer-showcase {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btn-contact {
+    width: 100%;
+  }
+}
